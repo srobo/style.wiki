@@ -1,5 +1,3 @@
-# Public Relations Coordinator
-
 ## Roles
 The Public Relations (PR) Coordinator has two major responsibilities, listed as follows:
 
